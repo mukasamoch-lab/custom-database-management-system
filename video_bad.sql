@@ -1,0 +1,1 @@
+SELECT id FROM Players p, Teams t;

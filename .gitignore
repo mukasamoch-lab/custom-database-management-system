@@ -1,0 +1,23 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local secrets and machine settings
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Generated databases and demo output
+*.db
+*.sqlite
+*.sqlite3
+sample.ra
+generated.ra
+postgres_results.csv
+bonus2_video_demo*/
+sql_pipeline_demo_db*/
